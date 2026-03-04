@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "960148098264",
+    "firebase_url": "https://passve-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "passve",
+    "storage_bucket": "passve.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960148098264:android:3b8e43a917d8e65f1f5bad",
+        "android_client_info": {
+          "package_name": "vn.passve.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhRbJVw65kpiXsZ5NsFnrZXCy0jC29O94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
